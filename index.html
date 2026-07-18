@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connect Nearby</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+overflow:hidden;
+background:#000;
+color:#fff;
+}
+
+video{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.overlay{
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.55);
+z-index:-1;
+}
+
+.container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.card{
+
+width:380px;
+backdrop-filter:blur(18px);
+background:rgba(255,255,255,.12);
+border:1px solid rgba(255,255,255,.2);
+border-radius:25px;
+padding:25px;
+text-align:center;
+box-shadow:0 20px 50px rgba(0,0,0,.5);
+
+animation:fade 1s ease;
+
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.avatar{
+
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #fff;
+
+}
+
+.name{
+
+font-size:30px;
+font-weight:700;
+margin-top:15px;
+
+}
+
+.age{
+opacity:.9;
+margin-top:5px;
+}
+
+.location{
+
+margin-top:10px;
+font-size:15px;
+}
+
+.bio{
+
+margin-top:18px;
+line-height:1.7;
+opacity:.95;
+
+}
+
+.stats{
+
+display:flex;
+justify-content:space-between;
+margin:25px 0;
+
+}
+
+.stat{
+flex:1;
+}
+
+.stat h2{
+font-size:24px;
+}
+
+.icons{
+
+display:flex;
+justify-content:center;
+gap:18px;
+margin-bottom:25px;
+
+}
+
+.icon{
+
+width:60px;
+height:60px;
+border-radius:50%;
+background:rgba(255,255,255,.15);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+
+transition:.3s;
+
+}
+
+.icon:hover{
+
+transform:scale(1.1);
+
+background:#ff4d6d;
+
+}
+
+button{
+
+width:100%;
+padding:15px;
+border:none;
+border-radius:50px;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+margin-top:12px;
+transition:.3s;
+
+}
+
+.primary{
+background:#ff4d6d;
+color:white;
+}
+
+.primary:hover{
+transform:scale(1.03);
+}
+
+.secondary{
+
+background:white;
+color:#111;
+
+}
+
+.secondary:hover{
+transform:scale(1.03);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<video autoplay muted loop playsinline>
+<source src="background.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<div class="card">
+
+<img class="avatar" src="profile.jpg">
+
+<div class="name">Sophia</div>
+
+<div class="age">24 Years Old</div>
+
+<div class="location">📍 escort </div>
+
+<div class="bio">
+Love meeting new people, chatting, traveling and making new friends.
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h2>12K</h2>
+Likes
+</div>
+
+<div class="stat">
+<h2>98%</h2>
+Match
+</div>
+
+<div class="stat">
+<h2>4.9★</h2>
+Rating
+</div>
+
+</div>
+
+<div class="icons">
+
+<div class="icon">❤️</div>
+
+<div class="icon">💬</div>
+
+<div class="icon">📹</div>
+
+</div>
+
+<button class="primary"
+onclick="window.location.href='https://dddijba.hubstatts.com/s/a9dcc55e8f7c9?sub1=mehedi';">
+Start video Chat
+</button>
+
+<button class="secondary"
+onclick="window.location.href='https://dddijba.chcliksm.com/s/a552876a4a61e?&sub1=mehedi';">
+Find More Matches
+</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
